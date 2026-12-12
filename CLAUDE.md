@@ -30,4 +30,7 @@ sign-ups → `api/subscribe` → same Telegram chat (only logged without it!).
 npx tsc --noEmit && npm run lint        # must stay clean
 node ~/Desktop/_ig/cdpshot.mjs http://localhost:3100/ /tmp/x.png 390 1   # mobile screenshot (0 = desktop)
 ```
+Live: https://theofficialoutlaw.vercel.app (user's own Vercel, team plvn) · GitHub plvn-code/theofficialoutlaw.
+Redeploy: `git push` + `vercel deploy --prod --yes --scope plvn1`.
+
 `node_modules` → symlink to `~/Desktop/nudes/node_modules`.

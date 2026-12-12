@@ -17,4 +17,7 @@
 6. Domain (theofficialoutlaw.com? amiraoutlaw.com was hers in 2024), logo file (vector) and better product photos.
 7. Stockists besides The Lux Loft (Blackwood, NJ)? Is AYO Boutique (Hagerstown) still carrying OUTLAW?
 
-## Not deployed yet (no GitHub / Vercel).
+## Live (2026-12-12)
+- GitHub: https://github.com/plvn-code/theofficialoutlaw (public)
+- Vercel (user's own team plvn): https://theofficialoutlaw.vercel.app — CLI deploy, no git auto-deploy.
+  Redeploy: `vercel deploy --prod --yes --scope plvn1`. Project framework had to be set to nextjs via API (CLI `project add` leaves it empty → all routes 404).
