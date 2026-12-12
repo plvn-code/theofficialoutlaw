@@ -1,0 +1,1236 @@
+{
+ "products": [
+  {
+   "slug": "varsity-collection-tee-black",
+   "name": "Varsity Collection Tee",
+   "color": "Black",
+   "cat": "tees",
+   "drop": "Varsity Collection",
+   "date": "2026-09-19",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Blackletter OUTLAW · Varsity Collection 1988 on the chest, “Worldwide” globe patch on the sleeve, full “Against All Odds” artwork on the back. Boxy fit.",
+   "bullets": [
+    "Front: OUTLAW Varsity Collection 1988",
+    "Back: “Against All Odds” print",
+    "Sleeve: Worldwide globe patch",
+    "Boxy, slightly oversized fit"
+   ],
+   "images": [
+    "/p/varsity-collection-tee-black-1.webp",
+    "/p/varsity-collection-tee-black-2.webp",
+    "/p/varsity-collection-tee-black-3.webp",
+    "/p/varsity-collection-tee-black-4.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "against-all-odds-tee-red",
+   "name": "Against All Odds Tee",
+   "color": "Red",
+   "cat": "tees",
+   "drop": "Varsity Collection",
+   "date": "2026-09-19",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "The Varsity Collection tee in red — OUTLAW Varsity Collection 1988 on the front, the full-colour “Against All Odds” artwork on the back.",
+   "bullets": [
+    "Front: OUTLAW Varsity Collection 1988",
+    "Back: “Against All Odds” print",
+    "Boxy, slightly oversized fit"
+   ],
+   "images": [
+    "/p/against-all-odds-tee-red-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "varsity-collection-tee-navy",
+   "name": "Varsity Collection Tee",
+   "color": "Navy",
+   "cat": "tees",
+   "drop": "Varsity Collection",
+   "date": "2026-09-19",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Navy colourway of the Varsity Collection tee with the white blackletter chest print and Worldwide sleeve patch.",
+   "bullets": [
+    "Front: OUTLAW Varsity Collection 1988",
+    "Sleeve: Worldwide globe patch",
+    "Boxy, slightly oversized fit"
+   ],
+   "images": [
+    "/p/varsity-collection-tee-navy-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "cheerleader-varsity-set",
+   "name": "Cheerleader Varsity Set",
+   "color": "Washed Grey",
+   "cat": "sets",
+   "drop": "Varsity Collection",
+   "date": "2026-09-22",
+   "status": "new",
+   "price": 85,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "desc": "Cropped washed-grey hoodie and matching skirt with pink laurel OUTLAW Varsity Collection print, baby-blue Worldwide patches and the Club Outlaw badge.",
+   "bullets": [
+    "Cropped hoodie + skirt",
+    "Pink OUTLAW laurel print",
+    "Blue Worldwide + Club Outlaw patches",
+    "Washed grey"
+   ],
+   "images": [
+    "/p/cheerleader-varsity-set-1.webp",
+    "/p/cheerleader-varsity-set-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "varsity-sweatsuit-tri-color",
+   "name": "Varsity Sweatsuit",
+   "color": "Tri Color / Solid Pink",
+   "cat": "sets",
+   "drop": "Varsity Collection",
+   "date": "2026-09-15",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "desc": "“Sacrifice Ln / History Rd.” Slightly oversized sweatsuit — tri-colour hoodie with the OUTLAW Varsity Collection 1988 print and solid pink sweats.",
+   "bullets": [
+    "Slight oversized sweatsuit",
+    "Hoodie: tri colour",
+    "Sweats: solid pink"
+   ],
+   "images": [
+    "/p/varsity-sweatsuit-tri-color-1.webp",
+    "/p/varsity-sweatsuit-tri-color-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "outlaw-sweatsuit-grey",
+   "name": "OUTLAW Sweatsuit",
+   "color": "Heather Grey",
+   "cat": "sets",
+   "drop": "Hustle Your Dreams Off",
+   "date": "2026-11-07",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Heather-grey hoodie and wide sweats with the tonal graffiti OUTLAW logo and contrast seams. “Hustle Your Dreams Off.”",
+   "bullets": [
+    "Hoodie + wide-leg sweats",
+    "Tonal graffiti OUTLAW logo",
+    "Contrast stitching"
+   ],
+   "images": [
+    "/p/outlaw-sweatsuit-grey-1.webp",
+    "/p/outlaw-sweatsuit-grey-2.webp",
+    "/p/outlaw-sweatsuit-grey-3.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "against-all-odds-crop-tee",
+   "name": "Against All Odds Crop Tee",
+   "color": "White",
+   "cat": "tees",
+   "drop": "Made in Bodega show",
+   "date": "2026-11-25",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "The smooth slight-crop fit with distressed sleeves, worn on the runway at the Made in Bodega fashion show.",
+   "bullets": [
+    "Slight crop fit",
+    "Distressed sleeves",
+    "Full-colour “Against All Odds” art"
+   ],
+   "images": [
+    "/p/against-all-odds-crop-tee-1.webp",
+    "/p/against-all-odds-crop-tee-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "alumni-flame-track-set",
+   "name": "Alumni Flame Track Set",
+   "color": "Black / Flame",
+   "cat": "sets",
+   "drop": "Back to back",
+   "date": "2026-03-27",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Zip track jacket and pants in flames — OUTLAW Alumni on the front, the “Ghost Ridah” flame skull on the back.",
+   "bullets": [
+    "Zip jacket + track pants",
+    "Front: OUTLAW Alumni",
+    "Back: Ghost Ridah flame skull"
+   ],
+   "images": [
+    "/p/alumni-flame-track-set-1.webp",
+    "/p/alumni-flame-track-set-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "project-souls-tee",
+   "name": "Project Souls Tee",
+   "color": "Cream",
+   "cat": "tees",
+   "drop": "Project Souls",
+   "date": "2026-03-22",
+   "status": "new",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Oversized print, slight crop, two colourways — skull, roses and the OUTLAW Project Souls lettering.",
+   "bullets": [
+    "Oversized print",
+    "Slight crop",
+    "Two colourways"
+   ],
+   "images": [
+    "/p/project-souls-tee-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "outlaw-shades",
+   "name": "OUTLAW Shades",
+   "color": "Black frame",
+   "cat": "accessories",
+   "drop": "Shades",
+   "date": "2026-06-02",
+   "status": "low",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "colors": [
+    {
+     "name": "Royal logo",
+     "note": "1 left"
+    },
+    {
+     "name": "Orange logo",
+     "note": "1 left"
+    },
+    {
+     "name": "Red logo",
+     "note": "2 left"
+    },
+    {
+     "name": "White logo",
+     "note": "Sold out"
+    },
+    {
+     "name": "Pink logo",
+     "note": "Sold out"
+    }
+   ],
+   "desc": "All shades are black — the OUTLAW logo colour varies. Blocks UVA & UVB rays, UV 400 protection.",
+   "bullets": [
+    "UV 400 protection",
+    "Blocks UVA & UVB",
+    "Black frames, logo colour varies"
+   ],
+   "images": [
+    "/p/outlaw-shades-1.webp",
+    "/p/outlaw-shades-2.webp",
+    "/p/outlaw-shades-3.webp"
+   ]
+  },
+  {
+   "slug": "outlaw-jacquard-beanie",
+   "name": "OUTLAW Jacquard Beanie",
+   "color": "6 colours",
+   "cat": "headwear",
+   "drop": "Beanie SZN",
+   "date": "2026-01-06",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "colors": [
+    {
+     "name": "Grey",
+     "note": ""
+    },
+    {
+     "name": "Tan",
+     "note": ""
+    },
+    {
+     "name": "Royal",
+     "note": ""
+    },
+    {
+     "name": "Pink",
+     "note": ""
+    },
+    {
+     "name": "Burgundy",
+     "note": ""
+    },
+    {
+     "name": "Black",
+     "note": ""
+    }
+   ],
+   "desc": "All-over OUTLAW jacquard knit. Limited edition — Lil Yachty snatched three.",
+   "bullets": [
+    "All-over OUTLAW jacquard",
+    "Limited edition",
+    "Grey · Tan · Royal · Pink · Burgundy · Black"
+   ],
+   "images": [
+    "/p/outlaw-jacquard-beanie-1.webp",
+    "/p/outlaw-jacquard-beanie-2.webp",
+    "/p/outlaw-jacquard-beanie-3.webp",
+    "/p/outlaw-jacquard-beanie-4.webp",
+    "/p/outlaw-jacquard-beanie-5.webp",
+    "/p/outlaw-jacquard-beanie-6.webp",
+    "/p/outlaw-jacquard-beanie-7.webp",
+    "/p/outlaw-jacquard-beanie-8.webp"
+   ]
+  },
+  {
+   "slug": "camo-trucker-one-of-one",
+   "name": "Camo Trucker",
+   "color": "Realtree camo",
+   "cat": "headwear",
+   "drop": "All One of Ones",
+   "date": "2026-12-04",
+   "status": "oneofone",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "desc": "All one of ones. Camo trucker with the embroidered lightning OUTLAW logo.",
+   "bullets": [
+    "1 of 1",
+    "Embroidered lightning logo",
+    "Camo"
+   ],
+   "images": [
+    "/p/camo-trucker-one-of-one-1.webp",
+    "/p/camo-trucker-one-of-one-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "skull-rose-hoodie-pink",
+   "name": "Skull & Rose Hoodie",
+   "color": "Dusty Pink",
+   "cat": "hoodies",
+   "drop": "Hoodie SZN",
+   "date": "2025-12-08",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Distressed pink hoodie — skull, roses, rain and the yellow OUTLAW arch. Built different.",
+   "bullets": [
+    "Distressed details",
+    "Skull & rose artwork",
+    "Yellow OUTLAW arch"
+   ],
+   "images": [
+    "/p/skull-rose-hoodie-pink-1.webp",
+    "/p/skull-rose-hoodie-pink-2.webp",
+    "/p/skull-rose-hoodie-pink-3.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "distressed-skull-hoodie-black",
+   "name": "Distressed Skull Hoodie",
+   "color": "Black",
+   "cat": "hoodies",
+   "drop": "Hoodie SZN",
+   "date": "2025-11-20",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Black distressed hoodie with the skull, rose, broken hearts and lightning print.",
+   "bullets": [
+    "Distressed hoodie",
+    "Skull & rose artwork",
+    "Broken hearts on the sleeve"
+   ],
+   "images": [
+    "/p/distressed-skull-hoodie-black-1.webp",
+    "/p/distressed-skull-hoodie-black-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "distressed-heartbreak-hoodie-grey",
+   "name": "Distressed Heartbreak Hoodie",
+   "color": "Grey",
+   "cat": "hoodies",
+   "drop": "Hoodie SZN",
+   "date": "2025-11-14",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Grey distressed hoodie — skull, broken heart, barbed wire and teardrops.",
+   "bullets": [
+    "Distressed hoodie",
+    "Skull & broken heart",
+    "Barbed-wire sleeve"
+   ],
+   "images": [
+    "/p/distressed-heartbreak-hoodie-grey-1.webp",
+    "/p/distressed-heartbreak-hoodie-grey-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "dont-shoot-the-messenger-crewneck",
+   "name": "Don’t Shoot The Messenger",
+   "color": "Royal / Yellow",
+   "cat": "hoodies",
+   "drop": "Don’t Shoot The Messenger",
+   "date": "2025-11-20",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "desc": "Very limited. Royal and yellow crewneck — OUTLAW Dept. 88, lips, skull, pistols and drip.",
+   "bullets": [
+    "Very limited",
+    "Sizes S – XL",
+    "OUTLAW Dept. 88 artwork"
+   ],
+   "images": [
+    "/p/dont-shoot-the-messenger-crewneck-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "club-outlaw-88-beanie",
+   "name": "Club Outlaw 88 Beanie",
+   "color": "Multi",
+   "cat": "headwear",
+   "drop": "Beanie SZN",
+   "date": "2025-11-17",
+   "status": "soldout",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "desc": "Club Outlaw 1988 on one side, 88 on the other.",
+   "bullets": [
+    "Reversible graphics",
+    "Seven colourways"
+   ],
+   "images": [
+    "/p/club-outlaw-88-beanie-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "varsity-edition-zip-hoodie-blue",
+   "name": "Varsity Edition Zip Hoodie",
+   "color": "Vintage Blue",
+   "cat": "hoodies",
+   "drop": "Varsity Edition",
+   "date": "2025-10-03",
+   "status": "soldout",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Vintage blue wash, hand-placed rhinestones, heavyweight, slight crop — true to size.",
+   "bullets": [
+    "Vintage blue",
+    "Hand-placed rhinestones",
+    "Heavyweight",
+    "Slight crop · true to size"
+   ],
+   "images": [
+    "/p/varsity-edition-zip-hoodie-blue-1.webp",
+    "/p/varsity-edition-zip-hoodie-blue-2.webp",
+    "/p/varsity-edition-zip-hoodie-blue-3.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "varsity-edition-zip-hoodie-yellow",
+   "name": "Varsity Edition Zip Hoodie",
+   "color": "Yellow",
+   "cat": "hoodies",
+   "drop": "Varsity Edition",
+   "date": "2025-10-07",
+   "status": "soldout",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Yellow Varsity Edition zip — OUTLAW 1988 on the front, “OUTLAW Alumni · Bonnie and Clyde · Billy the Kid” on the back.",
+   "bullets": [
+    "Rhinestone details",
+    "Back: OUTLAW Alumni artwork",
+    "Heavyweight"
+   ],
+   "images": [
+    "/p/varsity-edition-zip-hoodie-yellow-1.webp",
+    "/p/varsity-edition-zip-hoodie-yellow-2.webp",
+    "/p/varsity-edition-zip-hoodie-yellow-3.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "varsity-sweatsuit-black-tan",
+   "name": "Varsity Track Suit",
+   "color": "Black / Tan",
+   "cat": "sets",
+   "drop": "Varsity",
+   "date": "2025-08-29",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "desc": "“I grew up in a city and know sometimes we had less.” Black and tan zip jacket and pants with the OUTLAW Apparel 1988 crest. True to size — size up for a bigger fit.",
+   "bullets": [
+    "Sizes S – XL",
+    "True to size (size up for a bigger fit)",
+    "Black / Tan"
+   ],
+   "images": [
+    "/p/varsity-sweatsuit-black-tan-1.webp",
+    "/p/varsity-sweatsuit-black-tan-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "hand-painted-dad-hat",
+   "name": "Hand-Painted Dad Hat",
+   "color": "Cream / Splatter",
+   "cat": "headwear",
+   "drop": "Loading",
+   "date": "2025-08-01",
+   "status": "oneofone",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "desc": "Some 1 of 1’s, new colour-waves. Hand-sprayed cap with the lightning OUTLAW logo.",
+   "bullets": [
+    "1 of 1",
+    "Hand painted",
+    "All limited"
+   ],
+   "images": [
+    "/p/hand-painted-dad-hat-1.webp",
+    "/p/hand-painted-dad-hat-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "rhinestone-cap-lavender",
+   "name": "Rhinestone Cap",
+   "color": "Cream / Lavender",
+   "cat": "headwear",
+   "drop": "Loading",
+   "date": "2025-08-01",
+   "status": "oneofone",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "desc": "Cream crown, lavender brim, purple lightning OUTLAW and hand-set rhinestones.",
+   "bullets": [
+    "1 of 1",
+    "Rhinestone studs",
+    "Lavender brim"
+   ],
+   "images": [
+    "/p/rhinestone-cap-lavender-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "outlaw-snapback-red",
+   "name": "OUTLAW Snapback",
+   "color": "Cream / Red",
+   "cat": "headwear",
+   "drop": "Snapback",
+   "date": "2025-04-22",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "One size"
+   ],
+   "desc": "Cream trucker snapback with a red brim and the lightning OUTLAW logo.",
+   "bullets": [
+    "Snapback",
+    "Cream / Red"
+   ],
+   "images": [
+    "/p/outlaw-snapback-red-1.webp",
+    "/p/outlaw-snapback-red-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "club-outlaw-tee-cream",
+   "name": "Club Outlaw 1988 Tee",
+   "color": "Cream / Orange",
+   "cat": "tees",
+   "drop": "Club Outlaw",
+   "date": "2025-07-19",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Cream tee, orange logo — cropped, boxy, oversized fit. Limited quantities.",
+   "bullets": [
+    "Cropped · boxy · oversized",
+    "Limited quantities"
+   ],
+   "images": [
+    "/p/club-outlaw-tee-cream-1.webp",
+    "/p/club-outlaw-tee-cream-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "club-outlaw-2-panel-tee",
+   "name": "Club Outlaw 2-Panel Tee",
+   "color": "3 colourways",
+   "cat": "tees",
+   "drop": "Club Outlaw",
+   "date": "2025-06-01",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    {
+     "name": "White / Light Blue",
+     "note": ""
+    },
+    {
+     "name": "Gray / Pink",
+     "note": ""
+    },
+    {
+     "name": "White / Gold",
+     "note": ""
+    }
+   ],
+   "desc": "2-panel tee, cropped fit, unisex. Gray/Pink, White/Gold, White/Light Blue.",
+   "bullets": [
+    "2-panel construction",
+    "Cropped fit",
+    "Unisex"
+   ],
+   "images": [
+    "/p/club-outlaw-2-panel-tee-1.webp",
+    "/p/club-outlaw-2-panel-tee-2.webp",
+    "/p/club-outlaw-2-panel-tee-3.webp",
+    "/p/club-outlaw-2-panel-tee-4.webp"
+   ]
+  },
+  {
+   "slug": "windbreaker-jorts",
+   "name": "Windbreaker Jorts",
+   "color": "Black / White",
+   "cat": "bottoms",
+   "drop": "OUTLAW x HYDO",
+   "date": "2025-08-04",
+   "status": "soldout",
+   "price": null,
+   "sizes": [
+    "M"
+   ],
+   "desc": "Only one pair, size medium. Hand-painted by @hydopicasso.",
+   "bullets": [
+    "1 of 1 · size M",
+    "Hand-painted by HYDO Picasso"
+   ],
+   "images": [
+    "/p/windbreaker-jorts-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "outlaw-x-hydo-reversed-stitch-sweatsuit",
+   "name": "OUTLAW x HYDO Sweatsuit",
+   "color": "Black · Light Grey",
+   "cat": "sets",
+   "drop": "OUTLAW x HYDO",
+   "date": "2025-02-01",
+   "status": "limited",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "note": ""
+    },
+    {
+     "name": "Light Gray / White",
+     "note": ""
+    }
+   ],
+   "desc": "Reversed stitched, 100% soft cotton. Double-pocket hoodie, wide straight-cut pants with 5 front pockets. Collab with HYDO Picasso.",
+   "bullets": [
+    "Reversed stitching",
+    "100% soft cotton",
+    "Hoodie with double pockets",
+    "Wide straight leg · 5 front pockets"
+   ],
+   "images": [
+    "/p/outlaw-x-hydo-reversed-stitch-sweatsuit-1.webp",
+    "/p/outlaw-x-hydo-reversed-stitch-sweatsuit-2.webp",
+    "/p/outlaw-x-hydo-reversed-stitch-sweatsuit-3.webp"
+   ]
+  },
+  {
+   "slug": "distressed-cropped-hoodie",
+   "name": "Distressed Cropped Hoodie",
+   "color": "Acid Wash",
+   "cat": "hoodies",
+   "drop": "Risk Takers",
+   "date": "2025-04-20",
+   "status": "low",
+   "price": null,
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "colors": [
+    {
+     "name": "Pink / Purple logo",
+     "note": "1 M · 1 L"
+    },
+    {
+     "name": "Black / White logo",
+     "note": ""
+    }
+   ],
+   "desc": "Boxy oversized fit, acid wash, distressed and cropped. Two colour-waves: acid wash pink with purple logo, acid wash black with white logo.",
+   "bullets": [
+    "Boxy oversized fit",
+    "Acid wash",
+    "Distressed · cropped"
+   ],
+   "images": [
+    "/p/distressed-cropped-hoodie-1.webp",
+    "/p/distressed-cropped-hoodie-2.webp"
+   ]
+  },
+  {
+   "slug": "embroidered-logo-sweatsuit-grey",
+   "name": "Embroidered Logo Sweatsuit",
+   "color": "Charcoal",
+   "cat": "sets",
+   "drop": "Very Limited",
+   "date": "2024-10-19",
+   "status": "archive",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Very limited. Unisex sizes S – XXL, sky-blue heart OUTLAW embroidery.",
+   "bullets": [
+    "Unisex S – XXL",
+    "Embroidered logo"
+   ],
+   "images": [
+    "/p/embroidered-logo-sweatsuit-grey-1.webp",
+    "/p/embroidered-logo-sweatsuit-grey-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "lucky-star-sweatsuit",
+   "name": "Lucky Star Sweatsuit",
+   "color": "Forest / Yellow",
+   "cat": "sets",
+   "drop": "Lucky",
+   "date": "2024-04-22",
+   "status": "archive",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "No-strings hoodie and scrunch-bottom sweatpants.",
+   "bullets": [
+    "No-strings hoodie",
+    "Scrunch-bottom sweatpants",
+    "S – XXL"
+   ],
+   "images": [
+    "/p/lucky-star-sweatsuit-1.webp",
+    "/p/lucky-star-sweatsuit-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "stacked-sweatsuit",
+   "name": "Stacked Sweatsuit",
+   "color": "Black Fade / Red",
+   "cat": "sets",
+   "drop": "5 Year Anniversary",
+   "date": "2024-03-11",
+   "status": "archive",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "Released 3/19 for the brand’s 5-year anniversary. Stacked sweats, S – XXL.",
+   "bullets": [
+    "5 Year Anniversary drop",
+    "Stacked fit",
+    "S – XXL"
+   ],
+   "images": [
+    "/p/stacked-sweatsuit-1.webp",
+    "/p/stacked-sweatsuit-2.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "windbreaker-trapsuit",
+   "name": "Windbreaker TrapSuit",
+   "color": "Orange/Black/White · Olive/Tan",
+   "cat": "sets",
+   "drop": "Tis Da SZN",
+   "date": "2022-11-17",
+   "status": "archive",
+   "price": 85,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+   ],
+   "colors": [
+    {
+     "name": "Orange / Black / White",
+     "note": ""
+    },
+    {
+     "name": "Two Tone Olive / Tan",
+     "note": ""
+    }
+   ],
+   "desc": "3/4 zipper, wide leg, true to size (unisex). Two colour-waves.",
+   "bullets": [
+    "3/4 zip",
+    "Wide leg",
+    "True to size · unisex",
+    "S – XXXL"
+   ],
+   "images": [
+    "/p/windbreaker-trapsuit-1.webp",
+    "/p/windbreaker-trapsuit-2.webp",
+    "/p/windbreaker-trapsuit-3.webp"
+   ]
+  },
+  {
+   "slug": "tie-dye-hoodie",
+   "name": "Tie-Dye Hoodie",
+   "color": "Black / Multi",
+   "cat": "hoodies",
+   "drop": "Limited Edition",
+   "date": "2021-02-25",
+   "status": "archive",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "“Action is the foundational key to all success.” Black tie-dye hoodie with the orange OUTLAW Apparel logo.",
+   "bullets": [
+    "Limited edition",
+    "Tie-dye"
+   ],
+   "images": [
+    "/p/tie-dye-hoodie-1.webp"
+   ],
+   "colors": []
+  },
+  {
+   "slug": "black-red-sweatsuit",
+   "name": "OUTLAW Sweatsuit",
+   "color": "Black / Red",
+   "cat": "sets",
+   "drop": "2020",
+   "date": "2020-12-05",
+   "status": "archive",
+   "price": null,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "desc": "The black and red sweatsuit — OUTLAW Apparel on the hoodie, OUT 1988 on the leg.",
+   "bullets": [
+    "Hoodie + joggers",
+    "Black / Red"
+   ],
+   "images": [
+    "/p/black-red-sweatsuit-1.webp"
+   ],
+   "colors": []
+  }
+ ],
+ "looks": [
+  {
+   "key": "sacrifice",
+   "src": "/lb/sacrifice.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Sacrifice Ln / History Rd"
+  },
+  {
+   "key": "night",
+   "src": "/lb/night.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Hustle your dreams off"
+  },
+  {
+   "key": "night2",
+   "src": "/lb/night2.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "NBE"
+  },
+  {
+   "key": "bodega",
+   "src": "/lb/bodega.webp",
+   "w": 1305,
+   "h": 1600,
+   "caption": "Made in Bodega fashion show"
+  },
+  {
+   "key": "chinese",
+   "src": "/lb/chinese.webp",
+   "w": 1170,
+   "h": 1170,
+   "caption": "Against all odds"
+  },
+  {
+   "key": "navy",
+   "src": "/lb/navy.webp",
+   "w": 1170,
+   "h": 1170,
+   "caption": "Varsity Collection"
+  },
+  {
+   "key": "mural",
+   "src": "/lb/mural.webp",
+   "w": 1202,
+   "h": 1600,
+   "caption": "Built off consistency"
+  },
+  {
+   "key": "mural2",
+   "src": "/lb/mural2.webp",
+   "w": 1206,
+   "h": 1600,
+   "caption": "Global fashion"
+  },
+  {
+   "key": "shoot1",
+   "src": "/lb/shoot1.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "BTS video shoot"
+  },
+  {
+   "key": "shoot2",
+   "src": "/lb/shoot2.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Styled by @_brickgrimes"
+  },
+  {
+   "key": "racing",
+   "src": "/lb/racing.webp",
+   "w": 1280,
+   "h": 1600,
+   "caption": "Cut off all the iffy ones"
+  },
+  {
+   "key": "graffiti",
+   "src": "/lb/graffiti.webp",
+   "w": 1170,
+   "h": 1185,
+   "caption": "Jersey City"
+  },
+  {
+   "key": "jacket",
+   "src": "/lb/jacket.webp",
+   "w": 1440,
+   "h": 1459,
+   "caption": "OUTLAW graffiti"
+  },
+  {
+   "key": "yachty",
+   "src": "/lb/yachty.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Lil Yachty snatched 3 beanies"
+  },
+  {
+   "key": "nyfw",
+   "src": "/lb/nyfw.webp",
+   "w": 660,
+   "h": 878,
+   "caption": "NYFW"
+  },
+  {
+   "key": "nyfw2",
+   "src": "/lb/nyfw2.webp",
+   "w": 662,
+   "h": 880,
+   "caption": "NYFW"
+  },
+  {
+   "key": "purple",
+   "src": "/lb/purple.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Purple Brand flagship · 50 Howard St"
+  },
+  {
+   "key": "ayo",
+   "src": "/lb/ayo.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "AYO Boutique · Hagerstown"
+  },
+  {
+   "key": "showroom",
+   "src": "/lb/showroom.webp",
+   "w": 720,
+   "h": 1280,
+   "caption": "Showroom · 351 MLK Dr, Jersey City"
+  },
+  {
+   "key": "club",
+   "src": "/lb/club.webp",
+   "w": 1170,
+   "h": 1440,
+   "caption": "Fresshy Fresshy"
+  },
+  {
+   "key": "chair",
+   "src": "/lb/chair.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Shine in the dark"
+  },
+  {
+   "key": "wall",
+   "src": "/lb/wall.webp",
+   "w": 720,
+   "h": 960,
+   "caption": "Wall by @hydopicasso"
+  },
+  {
+   "key": "library",
+   "src": "/lb/library.webp",
+   "w": 1040,
+   "h": 1386,
+   "caption": "Legacy"
+  },
+  {
+   "key": "flowers",
+   "src": "/lb/flowers.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Flowers while you could still smell em"
+  },
+  {
+   "key": "hydo",
+   "src": "/lb/hydo.webp",
+   "w": 720,
+   "h": 900,
+   "caption": "OUTLAW x HYDO"
+  },
+  {
+   "key": "lionenzo",
+   "src": "/lb/lionenzo.webp",
+   "w": 1206,
+   "h": 1600,
+   "caption": "They just lessons"
+  },
+  {
+   "key": "police",
+   "src": "/lb/police.webp",
+   "w": 720,
+   "h": 960,
+   "caption": "Exactly who I think I am"
+  },
+  {
+   "key": "greenwall",
+   "src": "/lb/greenwall.webp",
+   "w": 1170,
+   "h": 1235,
+   "caption": "Club Outlaw 1988"
+  },
+  {
+   "key": "arena",
+   "src": "/lb/arena.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Might’ve been AI"
+  },
+  {
+   "key": "art",
+   "src": "/lb/art.webp",
+   "w": 1200,
+   "h": 1600,
+   "caption": "Masterpiece standing in a room full of art"
+  },
+  {
+   "key": "dispensary",
+   "src": "/lb/dispensary.webp",
+   "w": 706,
+   "h": 1254,
+   "caption": "Spread A Little Love · Jersey Dispensary"
+  },
+  {
+   "key": "trio",
+   "src": "/lb/trio.webp",
+   "w": 1200,
+   "h": 1500,
+   "caption": "Where life begins"
+  }
+ ]
+}
